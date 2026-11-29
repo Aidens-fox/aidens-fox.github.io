@@ -2,6 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://aidens-fox.codeberg.page/posts/908a4d94.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidens-fox.codeberg.page/posts/cccf1d27.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidens-fox.codeberg.page/posts/13c051c5.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidens-fox.codeberg.page/posts/623e5c8b.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://aidens-fox.codeberg.page/posts/ba19c6ee.html</loc>
+    
+    <lastmod>2026-11-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://aidens-fox.codeberg.page/posts/425e5bf4.html</loc>
     
     <lastmod>2026-11-22</lastmod>
@@ -56,24 +101,6 @@
   </url>
   
   <url>
-    <loc>https://aidens-fox.codeberg.page/posts/623e5c8b.html</loc>
-    
-    <lastmod>2026-10-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidens-fox.codeberg.page/posts/ba19c6ee.html</loc>
-    
-    <lastmod>2026-10-26</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://aidens-fox.codeberg.page/posts/7e27a659.html</loc>
     
     <lastmod>2026-10-10</lastmod>
@@ -110,15 +137,6 @@
   </url>
   
   <url>
-    <loc>https://aidens-fox.codeberg.page/posts/2d1a4ac8.html</loc>
-    
-    <lastmod>2026-09-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://aidens-fox.codeberg.page/posts/1df398c4.html</loc>
     
     <lastmod>2026-09-12</lastmod>
@@ -138,15 +156,6 @@
   
   <url>
     <loc>https://aidens-fox.codeberg.page/posts/82f2ef74.html</loc>
-    
-    <lastmod>2026-09-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidens-fox.codeberg.page/posts/cccf1d27.html</loc>
     
     <lastmod>2026-09-03</lastmod>
     
@@ -191,27 +200,9 @@
   </url>
   
   <url>
-    <loc>https://aidens-fox.codeberg.page/posts/908a4d94.html</loc>
-    
-    <lastmod>2026-08-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://aidens-fox.codeberg.page/posts/5808e95.html</loc>
     
     <lastmod>2026-08-22</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://aidens-fox.codeberg.page/posts/13c051c5.html</loc>
-    
-    <lastmod>2026-08-19</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -301,7 +292,7 @@
 
   <url>
     <loc>https://aidens-fox.codeberg.page/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -309,56 +300,56 @@
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/%E7%8E%A9%E6%9C%BA/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/%E8%B5%84%E6%BA%90/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/linux/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/dwm/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/%E8%BD%AF%E4%BB%B6/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/hexo/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/windows/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://aidens-fox.codeberg.page/tags/github/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>

@@ -1,5 +1,5 @@
 :root {
-  --body-bg-color: #eee;
+  --body-bg-color: #ebdbb2;
   --content-bg-color: #fff;
   --card-bg-color: #f5f5f5;
   --text-color: #555;
@@ -1447,7 +1447,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ff53e3;
+    background: #ffff53;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3124,10 +3124,10 @@ header.header {
 }
 .post-body h1,
 .post-body h2 {
-  border-bottom: 1px solid #eee;
+  border-bottom: 1px solid #ebdbb2;
 }
 .post-body h3 {
-  border-bottom: 1px dotted #eee;
+  border-bottom: 1px dotted #ebdbb2;
 }
 @media (min-width: 768px) and (max-width: 991px) {
   .main-inner {

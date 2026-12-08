@@ -19,12 +19,12 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancyapps-ui/6.1.14/fancybox/fancybox.css" integrity="sha256-mdaMxrItEW6hMIVJJNPKuX0B7KCSJQVEv3mVY4N2we4=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"aidens-fox.codeberg.page","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":350,"width_dual_column":350,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"base16/gruvbox-light-medium","dark":"base16/gruvbox-dark-medium"},"prism":{"light":"prism","dark":"prism-gruvbox-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"aidens-fox.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.29.0","exturl":false,"sidebar":{"position":"right","width_expanded":350,"width_dual_column":350,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"base16/gruvbox-light-medium","dark":"base16/gruvbox-dark-medium"},"prism":{"light":"prism","dark":"prism-gruvbox-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="前言微信，一个在国内十分重要的聊天软件，可以说在国内没有微信是寸步难行了，而微信有一个缺点就是不能在两个设备长期登录，对于一些有备用机的人就很不友好，因为备用机竟然连微信信息都看不了，在一些场景下就很不方便了,不过如果你的备用机是root过的，那么事情就好办了，只需要利用一个lsp模块就可以实现微信手机双登，不过在博文开始之前我还是有必要说明一下: 本博文仅提供教程，在实际操作之前请仔细考虑，如果">
 <meta property="og:type" content="article">
 <meta property="og:title" content="用lsp模块实现微信手机双登">
-<meta property="og:url" content="https://aidens-fox.codeberg.page/posts/93b3677b.html">
+<meta property="og:url" content="https://aidens-fox.github.io/posts/93b3677b.html">
 <meta property="og:site_name" content="Aidens的博客">
 <meta property="og:description" content="前言微信，一个在国内十分重要的聊天软件，可以说在国内没有微信是寸步难行了，而微信有一个缺点就是不能在两个设备长期登录，对于一些有备用机的人就很不友好，因为备用机竟然连微信信息都看不了，在一些场景下就很不方便了,不过如果你的备用机是root过的，那么事情就好办了，只需要利用一个lsp模块就可以实现微信手机双登，不过在博文开始之前我还是有必要说明一下: 本博文仅提供教程，在实际操作之前请仔细考虑，如果">
 <meta property="og:locale" content="zh_CN">
@@ -35,10 +35,10 @@
 <meta name="twitter:card" content="summary">
 
 
-<link rel="canonical" href="https://aidens-fox.codeberg.page/posts/93b3677b.html">
+<link rel="canonical" href="https://aidens-fox.github.io/posts/93b3677b.html">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://aidens-fox.codeberg.page/posts/93b3677b.html","path":"posts/93b3677b.html","title":"用lsp模块实现微信手机双登"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://aidens-fox.github.io/posts/93b3677b.html","path":"posts/93b3677b.html","title":"用lsp模块实现微信手机双登"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
 <title>用lsp模块实现微信手机双登 | Aidens的博客</title>
@@ -220,10 +220,10 @@
         </div>
         <ul class="links-of-blogroll-list">
             <li class="links-of-blogroll-item">
-              <a href="https://aidens-fox.codeberg.page/" title="https:&#x2F;&#x2F;aidens-fox.codeberg.page&#x2F;">主站</a>
+              <a href="https://aidens-fox.codeberg.page/" title="https:&#x2F;&#x2F;aidens-fox.codeberg.page&#x2F;" rel="noopener" target="_blank">主站</a>
             </li>
             <li class="links-of-blogroll-item">
-              <a href="https://aidens-fox.github.io/" title="https:&#x2F;&#x2F;aidens-fox.github.io&#x2F;" rel="noopener" target="_blank">副站</a>
+              <a href="https://aidens-fox.github.io/" title="https:&#x2F;&#x2F;aidens-fox.github.io&#x2F;">副站</a>
             </li>
         </ul>
       </div>
@@ -244,7 +244,7 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
-    <link itemprop="mainEntityOfPage" href="https://aidens-fox.codeberg.page/posts/93b3677b.html">
+    <link itemprop="mainEntityOfPage" href="https://aidens-fox.github.io/posts/93b3677b.html">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/images/avatar.gif">
@@ -350,7 +350,7 @@
   </li>
   <li class="post-copyright-link">
       <strong>本文链接：</strong>
-      <a href="https://aidens-fox.codeberg.page/posts/93b3677b.html" title="用lsp模块实现微信手机双登">https://aidens-fox.codeberg.page/posts/93b3677b.html</a>
+      <a href="https://aidens-fox.github.io/posts/93b3677b.html" title="用lsp模块实现微信手机双登">https://aidens-fox.github.io/posts/93b3677b.html</a>
   </li>
   <li class="post-copyright-license">
       <strong>版权声明： </strong>本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh" rel="noopener" target="_blank"><i class="fab fa-fw fa-creative-commons"></i>BY-NC-SA</a> 许可协议。转载请注明出处！

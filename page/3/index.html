@@ -169,7 +169,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">28</span>
+          <span class="site-state-item-count">26</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -231,215 +231,6 @@
     </div>
 
     <div class="main-inner index posts-expand">
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://aidens-fox.codeberg.page/posts/425e5bf4.html">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Aidens-fox">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Aidens的博客">
-      <meta itemprop="description" content="linux和windows折腾记录,软件资源分享">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Aidens的博客">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/posts/425e5bf4.html" class="post-title-link" itemprop="url">解决yt-dlp下载youtube视频要求登录验证</a>
-        </h2>
-
-        <div class="post-meta-container">
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">发表于</span>
-
-      <time title="创建时间：2026-06-29 11:41:05" itemprop="dateCreated datePublished" datetime="2026-06-29T11:41:05+08:00">2026-06-29</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar-check"></i>
-      </span>
-      <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-11-22 16:37:09" itemprop="dateModified" datetime="2026-11-22T16:37:09+08:00">2026-11-22</time>
-    </span>
-
-  
-    <span class="post-meta-break"></span>
-    <span class="post-meta-item" title="本文字数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-file-lines"></i>
-      </span>
-      <span class="post-meta-item-text">本文字数：</span>
-      <span>919</span>
-    </span>
-    <span class="post-meta-item" title="阅读时长">
-      <span class="post-meta-item-icon">
-        <i class="far fa-clock"></i>
-      </span>
-      <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>3 分钟</span>
-    </span>
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>yt-dlp是一个视频下载器，可以下载很多网站的视频，比如youtube,BiliBili等等，详细可下载网站请查看<a target="_blank" rel="noopener" href="https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md">仓库说明</a>，不过直接用<code>yt-dlp &#39;URL&#39;</code>大概率是下载不了的,会提示需要登录验证,因为youtube近年来不断加强反爬机制，运气好换一个干净一点ip就可以下载，但是很多情况下还是要登录验证，但是下载器怎么登录？所以就需要导入cookies,不过在此之前我们还需要下载一个东西-Deno</p>
-<blockquote>
-<p><strong>声明</strong>:本文仅作技术研究与个人体验分享,不构成使用建议。相关操作可能违反软件许可协议或平台规则,此工具请勿用于侵犯版权内容</p>
-</blockquote>
-<h3 id="下载yt-dlp和ffmpeg"><a href="#下载yt-dlp和ffmpeg" class="headerlink" title="下载yt-dlp和ffmpeg"></a>下载yt-dlp和ffmpeg</h3><p>打开yt-dlp发布页面:<br><a target="_blank" rel="noopener" href="https://github.com/yt-dlp/yt-dlp/releases">https://github.com/yt-dlp/yt-dlp/releases</a></p>
-<p>在最新版本里选择yt-dlp_win.zip下载</p>
-<p>然后打开ffmpeg的下载页面:<br><a target="_blank" rel="noopener" href="https://www.gyan.dev/ffmpeg/builds/">https://www.gyan.dev/ffmpeg/builds/</a></p>
-<p>选择ffmpeg-git-full.7z下载</p>
-<p>下载完成后分别解压到你知道的地方，文件夹路径不能有中文和特殊字符</p>
-<h3 id="在yt-dlp文件夹里添加Deno"><a href="#在yt-dlp文件夹里添加Deno" class="headerlink" title="在yt-dlp文件夹里添加Deno"></a>在yt-dlp文件夹里添加Deno</h3><p>Deno是一个JavaScript Runtime ,因为youtube近年来不断加强反爬机制,所以单单导入cookies还是无法下载的，所以需要添加Deno，项目链接:<br><a target="_blank" rel="noopener" href="https://github.com/denoland/deno/releases">https://github.com/denoland/deno/releases</a></p>
-<p>在发布页面选择最新版，下载deno-x86_64-pc-windows-msvc.zip，在把它解压到yt-dlp的文件里</p>
-<h3 id="设置环境变量"><a href="#设置环境变量" class="headerlink" title="设置环境变量"></a>设置环境变量</h3><p>打开windows设置，在里面点击系统，然后点击左边的关于，然后再点击右边的高级系统设置</p>
-<p>在弹出的窗口点击环境变量，在环境变量的界面用户变量那部分点击编辑，在编辑页面的右边点击新建，把你yt-dlp文件夹路径填上去，然后ffmpeg不要直接填根文件夹，要里面bin文件夹里面的，所以正确的是<code>D:\ffmpeng\bin</code> 然后点击确认，确认，确认</p>
-<h3 id="cookies是什么"><a href="#cookies是什么" class="headerlink" title="cookies是什么?"></a>cookies是什么?</h3><p>cookies是你在浏览网站时的时候由网站服务器存在你的计算机文件，用来记录一些偏好设定和跟踪什么的，而这其中就包含一些登录信息，而这些正好可以解决yt-dlp下载youtube视频要求登录验证问题，我们只需要把将cookie传递给yt-dlp就可以下载了</p>
-<blockquote>
-<p>cookies.txt 属于敏感文件,请勿公开展示或泄露</p>
-</blockquote>
-<h3 id="怎么将cookie传递给yt-dlp"><a href="#怎么将cookie传递给yt-dlp" class="headerlink" title="怎么将cookie传递给yt-dlp"></a>怎么将cookie传递给yt-dlp</h3><p>传入方法有两个，第一个就是直接从浏览器提取cookie，只需要输入:<br><code>yt-dlp --cookies-from-browser chrome &#39;URL&#39;</code><br><code>chrome</code>部分根据自己使用的浏览器名称修改</p>
-<p>第二个就是手动传递cookie，因为第一个方法对于我来说不太适用，所以使用手动导入就解决了我的问题，不过在下载之前我们需要在浏览器扩展商店下载一个插件来下载网站的cookie，也就是Get cookies.txt LOCALLY插件<br>下载链接</p>
-<p>chrome:<br><a target="_blank" rel="noopener" href="https://chrome.google.com/webstore/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc">https://chrome.google.com/webstore/detail/get-cookiestxt-locally/cclelndahbckbenkjhflpdbgdldlbecc</a></p>
-<p>firefox:<br><a target="_blank" rel="noopener" href="https://addons.mozilla.org/zh-CN/firefox/addon/get-cookies-txt-locally/">https://addons.mozilla.org/zh-CN/firefox/addon/get-cookies-txt-locally/</a></p>
-<p>项目地址: <a target="_blank" rel="noopener" href="https://github.com/kairi003/Get-cookies.txt-LOCALLY">https://github.com/kairi003/Get-cookies.txt-LOCALLY</a></p>
-<p>安装好插件后在你要下载的视频网页打开插件，选择”Export AII Cookies”下载到本地<br><img src="https://raw.githubusercontent.com/kairi003/Get-cookies.txt-LOCALLY/master/ss.png"></p>
-<p>然后执行命令:<br><code>yt-dlp --cookies /path/to/cookies/file.txt &#39;URL&#39;</code></p>
-<p>如果下载音频视频分离请检查是否存在ffmpeg这个环境变量</p>
-<p>这样就可以把视频下载到本地了，其他问题请参考官方文档:<br><a target="_blank" rel="noopener" href="https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp">https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp</a></p>
-
-      
-    </div>
-
-    
-    
-    
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>
-
-
-
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://aidens-fox.codeberg.page/posts/3f2347ff.html">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="Aidens-fox">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Aidens的博客">
-      <meta itemprop="description" content="linux和windows折腾记录,软件资源分享">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Aidens的博客">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/posts/3f2347ff.html" class="post-title-link" itemprop="url">解决github 2FA认证问题</a>
-        </h2>
-
-        <div class="post-meta-container">
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">发表于</span>
-
-      <time title="创建时间：2026-06-27 21:50:48" itemprop="dateCreated datePublished" datetime="2026-06-27T21:50:48+08:00">2026-06-27</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar-check"></i>
-      </span>
-      <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-06-28 00:20:45" itemprop="dateModified" datetime="2026-06-28T00:20:45+08:00">2026-06-28</time>
-    </span>
-
-  
-    <span class="post-meta-break"></span>
-    <span class="post-meta-item" title="本文字数">
-      <span class="post-meta-item-icon">
-        <i class="far fa-file-lines"></i>
-      </span>
-      <span class="post-meta-item-text">本文字数：</span>
-      <span>361</span>
-    </span>
-    <span class="post-meta-item" title="阅读时长">
-      <span class="post-meta-item-icon">
-        <i class="far fa-clock"></i>
-      </span>
-      <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>1 分钟</span>
-    </span>
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>在几个星期前我的邮箱收到github的通知要我添加2FA认证，不然无法在登录，一开始我也没有在意，直到早上我要登录github的时候才发现真的登录不了，要2FA认证才可以，关于这个2FA认证有几个官方的解决方法，专门下载一个软件比如Microsoft Authenticator来添加认证或使用手机号接收验证码，不过手机号没有中国+86的，而我也不可能专门下一个软件来搞认证的，这样做就点太繁琐了，就和国内的某些软件或网页端一样，登录还要使用手机软件扫码，十分恶心，不过我倒是找到了解决方案<br><img src="/img/a.png"></p>
-<h3 id="浏览器插件解决认证"><a href="#浏览器插件解决认证" class="headerlink" title="浏览器插件解决认证"></a>浏览器插件解决认证</h3><p>authenticator是一个浏览器插件，是一次性密码 (OTP) 客户端，可以扫描二维码添加账户这一点即可解决github 2FA认证问题<br><img src="/img/b.png"><br>项目链接:<a target="_blank" rel="noopener" href="https://github.com/Authenticator-Extension/Authenticator">https://github.com/Authenticator-Extension/Authenticator</a><br>相关网站:<a target="_blank" rel="noopener" href="https://authenticator.cc/">https://authenticator.cc/</a></p>
-<h3 id="使用Authenticator"><a href="#使用Authenticator" class="headerlink" title="使用Authenticator"></a>使用Authenticator</h3><p>首先你要在浏览器添加这个插件<br>chrome:<br><a target="_blank" rel="noopener" href="https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai">https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai</a><br>firfox:<br><a target="_blank" rel="noopener" href="https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website">https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website</a><br>edge:<br><a target="_blank" rel="noopener" href="https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio">https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio</a><br>添加完成后把插件打开，选择扫描QR码，这时候就会在当前页面出现一个框选，框选那个码就可以收到验证码，把验证码填入就可以进入了<br><img src="/img/c.png"></p>
-
-      
-    </div>
-
-    
-    
-    
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>
-
-
-
 
     
 
@@ -593,7 +384,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-09-25 10:25:07" itemprop="dateModified" datetime="2026-09-25T10:25:07+08:00">2026-09-25</time>
+      <time title="修改时间：2026-12-08 20:44:48" itemprop="dateModified" datetime="2026-12-08T20:44:48+08:00">2026-12-08</time>
     </span>
 
   
@@ -603,14 +394,14 @@
         <i class="far fa-file-lines"></i>
       </span>
       <span class="post-meta-item-text">本文字数：</span>
-      <span>1.5k</span>
+      <span>1.6k</span>
     </span>
     <span class="post-meta-item" title="阅读时长">
       <span class="post-meta-item-icon">
         <i class="far fa-clock"></i>
       </span>
       <span class="post-meta-item-text">阅读时长 &asymp;</span>
-      <span>5 分钟</span>
+      <span>6 分钟</span>
     </span>
 </div>
 
@@ -623,7 +414,6 @@
     <div class="post-body" itemprop="articleBody">
           <h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>本篇博文会带你从零开始安装配置dwm<br>你也可以看看我的dwm配置，虽然说不是很完美，但是正常使用是没有什么问题的:</p>
 <p><a target="_blank" rel="noopener" href="https://github.com/Aidens-fox/dwm">https://github.com/Aidens-fox/dwm</a></p>
-<h3 id="配置完成的效果"><a href="#配置完成的效果" class="headerlink" title="配置完成的效果"></a>配置完成的效果</h3><p><img src="/img/2.png" alt="337"><br><img src="/img/3.png" alt="337"></p>
 <h3 id="下载安装-启动dwm"><a href="#下载安装-启动dwm" class="headerlink" title="下载安装&amp;启动dwm"></a>下载安装&amp;启动dwm</h3><p>在安装dwm之前我们需要安装一些必要的软件，比如xorg，编译工具等等<br><code>sudo pacman -S base-devel git xorg-server xorg-xinit xorg-xrandr xorg-xsetroot xorg-xset xsel xorg-xkill libx11 libxft libxinerama xwallpaper</code><br>我们可以使用git工具来克隆dwm项目<br><code>git clone https://git.suckless.org/dwm</code></p>
 <p>其他的比如st,dmenu也需要克隆，不然进入后无法打开终端和软件启动器<br>st: <code>git clone https://git.suckless.org/st</code><br>dmenu: <code>git clone https://git.suckless.org/dmenu</code></p>
 <p>克隆完成后cd到项目目录编译安装dwm(st和dmenu也一样)<br>&#96;sudo make clean install</p>
@@ -662,7 +452,7 @@
 <p>然后在.xinitrc里添加<br><code>slstatus &amp;</code></p>
 <p>其他类似的软件自行google</p>
 <h3 id="自启动软件"><a href="#自启动软件" class="headerlink" title="自启动软件"></a>自启动软件</h3><p>我们编辑.xinitrc文件<br>在里面添加你需要自启动的软件，比如fcitx5<br><code>exec fcitx5 &amp;</code></p>
-<h3 id="打补丁"><a href="#打补丁" class="headerlink" title="打补丁"></a>打补丁</h3><p>补丁是dwm的一大特色，我们可以到<a target="_blank" rel="noopener" href="https://dwm.suckless.org/patches/%E5%8E%BB%E6%89%BE%E8%A1%A5%E4%B8%81%EF%BC%8C%E7%84%B6%E5%90%8E%E5%9C%A8dwm%E7%9B%AE%E5%BD%95%E4%B8%8B%E6%96%B0%E5%BB%BA%E4%B8%80%E4%B8%AA%E5%8F%ABpatches%E7%9A%84%E6%96%87%E4%BB%B6%E5%A4%B9">https://dwm.suckless.org/patches/去找补丁，然后在dwm目录下新建一个叫patches的文件夹</a><br><code>mkdir patches</code><br>把你想要的补丁下载下来，如attachaside，再安装补丁<br><code>patch &lt; patches/dwm-xxxxxxx.diff</code><br>卸载补丁<br><code>patch -R &lt; patches/dwm-xxxxxxxxx.diff</code></p>
+<h3 id="打补丁"><a href="#打补丁" class="headerlink" title="打补丁"></a>打补丁</h3><p>补丁是dwm的一大特色，我们可以到 <a target="_blank" rel="noopener" href="https://dwm.suckless.org/patches/">https://dwm.suckless.org/patches/</a>  去找补丁，然后在dwm目录下新建一个叫patches的文件夹<br><code>mkdir patches</code><br>把你想要的补丁下载下来，如attachaside，再安装补丁<br><code>patch &lt; patches/dwm-xxxxxxx.diff</code><br>卸载补丁<br><code>patch -R &lt; patches/dwm-xxxxxxxxx.diff</code></p>
 <p>不过在打补丁的过程中可能会出现报错，这个时候就要查config.def.h.rej和dwm.c.rej文件来看看需要删除什么和添加什么，然后在重新编译基本就可以解决问题了</p>
 <h3 id="解决dwm浏览器无法弹出文件对话框"><a href="#解决dwm浏览器无法弹出文件对话框" class="headerlink" title="解决dwm浏览器无法弹出文件对话框"></a>解决dwm浏览器无法弹出文件对话框</h3><p>参考<a target="_blank" rel="noopener" href="https://forum.archlinuxcn.org/t/topic/13788">https://forum.archlinuxcn.org/t/topic/13788</a><br>把以下命令添加到.xinitrc文件中</p>
 <figure class="highlight css"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">dbus-update-activation-environment <span class="attr">--systemd</span> <span class="attribute">DISPLAY</span></span><br></pre></td></tr></table></figure>
@@ -672,6 +462,9 @@
 <h3 id="解决火焰截图无法截屏"><a href="#解决火焰截图无法截屏" class="headerlink" title="解决火焰截图无法截屏"></a>解决火焰截图无法截屏</h3><p>参考<a target="_blank" rel="noopener" href="https://bbs.archlinux.org/viewtopic.php?id=313917">https://bbs.archlinux.org/viewtopic.php?id=313917</a><br>在&#x2F;.config&#x2F;flameshot&#x2F;flameshot.ini文件添加</p>
 <figure class="highlight ini"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="section">[General]</span></span><br><span class="line"><span class="attr">useX11LegacyScreenshot</span>=<span class="literal">true</span></span><br></pre></td></tr></table></figure>
 
+<h3 id="修改分辨率"><a href="#修改分辨率" class="headerlink" title="修改分辨率"></a>修改分辨率</h3><p>如果你发现你的显示器显示的画面偏大或偏小，你可以使用<code>xrandr</code>命令显示所以显示器，然后选择你要修改的显示器在终端执行:<br><code>xranr --output 显示器名 --mode 屏幕分辨率 --rate 屏幕刷新率</code></p>
+<p>如果你要长久如此设置就在.xinitrc添加什么的命令</p>
+<p>其他东西参考以下链接:<br>archwiki:<br><a target="_blank" rel="noopener" href="https://wiki.archlinuxcn.org/wiki/Dwm">https://wiki.archlinuxcn.org/wiki/Dwm</a></p>
 
       
     </div>
@@ -1154,14 +947,14 @@
       <i class="fa fa-chart-line"></i>
     </span>
       <span>站点总字数：</span>
-    <span title="站点总字数">28k</span>
+    <span title="站点总字数">26k</span>
   </span>
   <span class="post-meta-item">
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
       <span>站点阅读时长 &asymp;</span>
-    <span title="站点阅读时长">1:42</span>
+    <span title="站点阅读时长">1:33</span>
   </span>
 </div>
 <div class="busuanzi-count">
@@ -1204,7 +997,7 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
-<script class="next-config" data-name="utterances" type="application/json">{"enable":true,"repo":"Aidens-fox/aidens-fox.github.io","issue_term":"pathname","theme":"gruvbox-dark"}</script>
+<script class="next-config" data-name="utterances" type="application/json">{"enable":true,"repo":"Aidens-fox/aidens-fox.github.io","issue_term":"pathname","theme":"github-dark"}</script>
 <script src="/js/third-party/comments/utterances.js" defer></script>
 
 </body>

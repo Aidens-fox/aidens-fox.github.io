@@ -10,7 +10,26 @@
   <rights>All rights reserved 2026, Aidens-fox</rights>
   <subtitle>linux和windows折腾记录,软件资源分享</subtitle>
   <title>Aidens的博客</title>
-  <updated>2026-11-07T05:17:57.131Z</updated>
+  <updated>2026-12-09T13:37:27.348Z</updated>
+  <entry>
+    <author>
+      <name>Aidens-fox</name>
+    </author>
+    <category term="资源" scheme="https://aidens-fox.github.io/tags/%E8%B5%84%E6%BA%90/"/>
+    <category term="linux" scheme="https://aidens-fox.github.io/tags/linux/"/>
+    <category term="游戏" scheme="https://aidens-fox.github.io/tags/%E6%B8%B8%E6%88%8F/"/>
+    <content>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>我之前常常听别人说linux支持的游戏很少，在断断续续使用linux快一年后，原生支持的游戏确实挺少的，很多游戏还是只支持windows端，要游玩需要套上兼容层，这一过程必然很有一些性能的损失，对于一些性能较低的设备可能会造成一些卡顿，所以我本篇博文要分享一些原生支持linux的游戏，且大部分都对性能要求不高，即使是性能较弱的设备也能流程游玩</p><p>下载这些游戏如果你有钱那你可以到steam继续购买，如果你经济条件不允许那你可以到<a href="https://rutracker.org/">Rutracker</a>的linux专区搜索相关的资源再使用bt下载器来进行下载，关于bt下载器可以参考我之前的博文:<br><a href="https://aidens-fox.github.io/posts/82f2ef74.html">qbittorrent配置和使用</a></p><h3 id="泰拉瑞亚-Terraria"><a href="#泰拉瑞亚-Terraria" class="headerlink" title="泰拉瑞亚(Terraria)"></a>泰拉瑞亚(Terraria)</h3><p>一个由 <a href="https://terraria.wiki.gg/zh/wiki/Re-Logic" title="Re-Logic">Re-Logic</a> 所开发的2d沙盒游戏，你可以在里面尽情的探索世界，可世界并不是温馨祥和的，你需要消灭那些boss，但没有人强迫你必须要消灭那些东西，你也可以在这个世界走走停停，钓鱼或建造，一切都是你来决定，如果你想要消灭那些boss也有许多装备供你选择，这里引用官方维基的一段话：</p><blockquote><p>为生存、财富、荣耀而战，整个世界尽在指尖。深入洞穴，寻找更强大的敌人，在战斗中考验勇气，或者建造你自己的城市——在泰拉瑞亚的世界中，全由你决定！</p></blockquote><p>不过如果你是新手，那在开局要尽快搭建一个房屋，让自己有家可归，因为夜晚是很危险的，如果不知道怎么合成一些东西你可以询问向导，其他不知道东西可以查阅泰拉瑞亚的官方维基:<br><a href="https://terraria.wiki.gg/zh/wiki/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A">https://terraria.wiki.gg/zh/wiki/%E6%B3%B0%E6%8B%89%E7%91%9E%E4%BA%9A</a></p><h3 id="僵尸毁灭工程-Project-Zomboid"><a href="#僵尸毁灭工程-Project-Zomboid" class="headerlink" title="僵尸毁灭工程(Project Zomboid)"></a>僵尸毁灭工程(Project Zomboid)</h3><p>你是否幻想过僵尸爆发后的世界，在这个游戏里，肯塔基州爆发僵尸病毒，而你是那个没有变成僵尸的幸运儿，可这也是一个倒霉的事情，你必须独自一个人面对那些僵尸，你要时刻小心，因为你的生命只有一次，游戏十分真实，你除了要喝水吃饭，还需要考虑睡眠和卫生甚至心理问题这些</p><p>如果你在某一天被僵尸咬伤，那你最好早点准备后事，因为被咬伤必定会变成那些僵尸的一伙，不过这可能也算是一种解脱了，在经过无数个漫漫长夜之后终于不用再担惊受怕了，因为你成为那个大家庭的一员了</p><h3 id="土豆兄弟-Brotato"><a href="#土豆兄弟-Brotato" class="headerlink" title="土豆兄弟(Brotato)"></a>土豆兄弟(Brotato)</h3><p>这个是我的一个朋友推荐的，我看到godot的标志就尝试搜索看看有没有linux版本，因为godot在导出项目是支持导出linux格式的，不出意外土豆兄弟确实有linux版，这种就比较适合在微机课上玩了，快节奏快反馈，对于无聊的微机课是极好的，打完几个回合基本也就下课了，可谓是打磨时间的好东西</p><p>不过这个游戏的中文名土豆兄弟对于我这个闽南人来说总感觉怪怪的，因为闽南话土豆就是花生的意思，而闽南话的马铃薯才是土豆的意思，所以我和我的同学就总是使用闽南话来说这个游戏的名字，也就是花生兄弟了(-:</p>]]>
+    </content>
+    <id>https://aidens-fox.github.io/posts/3013dfe1.html</id>
+    <link href="https://aidens-fox.github.io/posts/3013dfe1.html"/>
+    <published>2026-12-09T09:33:40.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>我之前常常听别人说linux支持的游戏很少，在断断续续使用linux快一年后，原生支持的游戏确实挺少的，很多游戏还是只支持windows端，]]>
+    </summary>
+    <title>推荐一些原生支持linux的游戏</title>
+    <updated>2026-12-09T13:37:27.348Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Aidens-fox</name>
@@ -348,22 +367,5 @@
     </summary>
     <title>解决yt-dlp下载youtube视频要求登录验证</title>
     <updated>2026-11-22T08:37:09.298Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Aidens-fox</name>
-    </author>
-    <category term="github" scheme="https://aidens-fox.github.io/tags/github/"/>
-    <content>
-      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>在几个星期前我的邮箱收到github的通知要我添加2FA认证，不然无法在登录，一开始我也没有在意，直到早上我要登录github的时候才发现真的登录不了，要2FA认证才可以，关于这个2FA认证有几个官方的解决方法，专门下载一个软件比如Microsoft Authenticator来添加认证或使用手机号接收验证码，不过手机号没有中国+86的，而我也不可能专门下一个软件来搞认证的，这样做就点太繁琐了，就和国内的某些软件或网页端一样，登录还要使用手机软件扫码，十分恶心，不过我倒是找到了解决方案<br><img src="/img/a.png"></p><h3 id="浏览器插件解决认证"><a href="#浏览器插件解决认证" class="headerlink" title="浏览器插件解决认证"></a>浏览器插件解决认证</h3><p>authenticator是一个浏览器插件，是一次性密码 (OTP) 客户端，可以扫描二维码添加账户这一点即可解决github 2FA认证问题<br><img src="/img/b.png"><br>项目链接:<a href="https://github.com/Authenticator-Extension/Authenticator">https://github.com/Authenticator-Extension/Authenticator</a><br>相关网站:<a href="https://authenticator.cc/">https://authenticator.cc/</a></p><h3 id="使用Authenticator"><a href="#使用Authenticator" class="headerlink" title="使用Authenticator"></a>使用Authenticator</h3><p>首先你要在浏览器添加这个插件<br>chrome:<br><a href="https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai">https://chrome.google.com/webstore/detail/authenticator/bhghoamapcdpbohphigoooaddinpkbai</a><br>firfox:<br><a href="https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website">https://addons.mozilla.org/en-US/firefox/addon/auth-helper?src=external-website</a><br>edge:<br><a href="https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio">https://microsoftedge.microsoft.com/addons/detail/ocglkepbibnalbgmbachknglpdipeoio</a><br>添加完成后把插件打开，选择扫描QR码，这时候就会在当前页面出现一个框选，框选那个码就可以收到验证码，把验证码填入就可以进入了<br><img src="/img/c.png"></p>]]>
-    </content>
-    <id>https://aidens-fox.github.io/posts/3f2347ff.html</id>
-    <link href="https://aidens-fox.github.io/posts/3f2347ff.html"/>
-    <published>2026-06-27T13:50:48.000Z</published>
-    <summary>
-      <![CDATA[<h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>在几个星期前我的邮箱收到github的通知要我添加2FA认证，不然无法在登录，一开始我也没有在意，直到早上我要登录github的时候才发现真]]>
-    </summary>
-    <title>解决github 2FA认证问题</title>
-    <updated>2026-06-27T16:20:45.000Z</updated>
   </entry>
 </feed>

@@ -29,7 +29,7 @@
 <meta property="og:description" content="前言如果你使用dwm这个窗口管理器，那你肯定知道st，一个短小精悍的终端，也是dwm的默认终端，是suckless社区开发的终端，整体十分轻便快捷，但是默认的st十分简单，简单到连历史翻页都没有，不过这些都是可以通过打补丁的方式来扩展和自定义你的st，所以本篇博文我会教你从零开始配置一个短小精悍的终端-st 下载首先我们肯定有先把他下载下来，我们使用git工具把他克隆到本地:git clone h">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-06-30T13:48:46.000Z">
-<meta property="article:modified_time" content="2026-06-30T15:12:41.000Z">
+<meta property="article:modified_time" content="2026-12-20T05:05:04.973Z">
 <meta property="article:author" content="Aidens-fox">
 <meta property="article:tag" content="dwm">
 <meta property="article:tag" content="linux">
@@ -174,7 +174,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">27</span>
+          <span class="site-state-item-count">25</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -200,6 +200,9 @@
       </span>
       <span class="links-of-author-item">
         <a href="https://bsky.app/profile/aidens-fox.bsky.social" title="Bluesky → https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;aidens-fox.bsky.social" rel="noopener me" target="_blank">Bluesky</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="https://www.twitch.tv/aidensfox" title="Twitch → https:&#x2F;&#x2F;www.twitch.tv&#x2F;aidensfox" rel="noopener me" target="_blank">Twitch</a>
       </span>
   </div>
   <div class="cc-license animated" itemprop="license">
@@ -274,9 +277,15 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
-      
 
-      <time title="创建时间：2026-06-30 21:48:46 / 修改时间：23:12:41" itemprop="dateCreated datePublished" datetime="2026-06-30T21:48:46+08:00">2026-06-30</time>
+      <time title="创建时间：2026-06-30 21:48:46" itemprop="dateCreated datePublished" datetime="2026-06-30T21:48:46+08:00">2026-06-30</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-12-20 13:05:04" itemprop="dateModified" datetime="2026-12-20T13:05:04+08:00">2026-12-20</time>
     </span>
 
   
@@ -318,7 +327,7 @@
 <ol>
 <li>st-font2<br>一个可以添加备用字体的补丁，因为我英文文喜欢JetBrainsMono字体，中文布局喜欢Sarasa Mono SC(更纱黑体)，但是默认st只支持一个字体这个插件很好的解决了这个问题<br>下载链接: <a target="_blank" rel="noopener" href="https://st.suckless.org/patches/font2/">https://st.suckless.org/patches/font2/</a><br>因为补丁是会更新版本的，所以我就直接贴出下载页面了，我们只需要选择新版本然后鼠标右键选择从链接另存为文件，选择刚才创建的patches文件夹，下载完成后直接使用patch命令来打补丁：<br><code>patch &lt; patches/st-font2-0.8.5.diff</code><br>打好后看看有没有产生config.def.h.rej，如果有就说明要手动添加或删除一些代码，我们打开config.def.h配置font2:</li>
 </ol>
-<figure class="highlight arduino"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 默认字体</span></span><br><span class="line"><span class="type">static</span> <span class="type">char</span> *font = <span class="string">&quot;JetBrainsMono Nerd Font:pixelsize=30:antialias=true:autohint=true&quot;</span>;</span><br><span class="line"><span class="comment">// 备用字体</span></span><br><span class="line"><span class="type">static</span> <span class="type">char</span> *font2[] = &#123;</span><br><span class="line">	<span class="string">&quot;Sarasa Mono SC:pixelsize=30:antialias=true:autohint=true&quot;</span>, </span><br><span class="line">	<span class="string">&quot;Noto Color Emoji:pixelsize=30:antialias=true:autohint=true&quot;</span>, </span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
+<figure class="highlight arduino"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">static</span> <span class="type">char</span> *font = <span class="string">&quot;JetBrainsMono Nerd Font:pixelsize=30:antialias=true:autohint=true&quot;</span>;</span><br><span class="line"><span class="comment">/* Spare fonts */</span></span><br><span class="line"><span class="type">static</span> <span class="type">char</span> *font2[] = &#123;</span><br><span class="line">	<span class="string">&quot;Sarasa Mono SC:pixelsize=30:antialias=true:autohint=true&quot;</span>, </span><br><span class="line">	<span class="string">&quot;Noto Color Emoji:pixelsize=30:antialias=true:autohint=true&quot;</span>, </span><br><span class="line">&#125;;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 <p>修改完成后在编译安装(如果你在打补丁之前编译安装了，记得把config.h删除了,然后建议每个补丁安装配置完成后都编译安装看看有没有什么问题)<br><code>sudo make clean install</code></p>
 <ol start="2">
 <li>st-colorschemes<br>这个补丁添加了多种配色方案，只需要使用默认的alt+1~8即可切换配色方案，在原版的st只有一个很刺眼的配色(个人)，没有Gruvbox那种柔和的感觉<br>下载链接:<a target="_blank" rel="noopener" href="https://st.suckless.org/patches/colorschemes/">https://st.suckless.org/patches/colorschemes/</a><br>选择完成后还是使用patch命令来打补丁<br><code>patch &lt; patches/st-colorschemes-0.8.5.diff</code><br>打好后看看有没有产生config.def.h.rej，如果有就说明要手动添加或删除一些代码，我们打开config.def.h配置colorschemes，主要是配置默认的配色方案</li>
